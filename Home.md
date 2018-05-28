@@ -1,4 +1,4 @@
-`import com.jpm.robotics.client.RobotCommandImpl; 
+import com.jpm.robotics.client.RobotCommandImpl; 
 import com.jpm.robotics.client.RobotStateRes;
 
 public class ClientClass {
@@ -7,31 +7,30 @@ public static void main(String ag[]){
 	
 	RobotStateRes response = new RobotCommandImpl().getCurrentState();
 	System.out.println(response.toString());
-	System.out.println("---------------------------------------------------------------------------------------------");
-
+	
 	RobotStateRes responseAfterInformReachedLocker = new RobotCommandImpl().informReachedLocker();
 	System.out.println(responseAfterInformReachedLocker.toString());
-	System.out.println("---------------------------------------------------------------------------------------------");
+	
 
 	RobotStateRes responseAfterInformLockerOpened = new RobotCommandImpl().informLockerOpened();
 	System.out.println(responseAfterInformLockerOpened.toString());
-	System.out.println("---------------------------------------------------------------------------------------------");
+	
 
 	RobotStateRes responseAfterInformReachedDesk = new RobotCommandImpl().informReachedDesk();
 	System.out.println(responseAfterInformReachedDesk.toString());
-	System.out.println("---------------------------------------------------------------------------------------------");
+	
 
 	RobotStateRes responseAfterInformPackageDelivered = new RobotCommandImpl().informPackageDelivered();
 	System.out.println(responseAfterInformPackageDelivered.toString());
-	System.out.println("---------------------------------------------------------------------------------------------");
+	
 
 	RobotStateRes responseAfterResetState = new RobotCommandImpl().resetState();
 	System.out.println(responseAfterResetState.toString());
-	System.out.println("---------------------------------------------------------------------------------------------");
+	
 
 }
 }
-`
+
 
 # APIs 
 
