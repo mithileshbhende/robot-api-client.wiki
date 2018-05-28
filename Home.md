@@ -31,10 +31,19 @@ public static void main(String ag[]){
 }
 }
 
+To Start:
 https://robot-server-v1.herokuapp.com/commands?updateState=start&user=XXXX2 
+
+Reached Locker: 
 https://robot-server-v1.herokuapp.com/commands?updateState=reachedLocker 
+
+Locker Opened:
 https://robot-server-v1.herokuapp.com/commands?updateState=lockerOpened 
+
+Reached Desk:
 https://robot-server-v1.herokuapp.com/commands?updateState=reachedDesk 
+
+Package Delivered To Desk:
 https://robot-server-v1.herokuapp.com/commands?updateState=packageDelivered 
 
 Following resets the states of all the flags
