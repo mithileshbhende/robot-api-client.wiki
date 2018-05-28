@@ -8,23 +8,28 @@ public static void main(String ag[]){
 	RobotStateRes response = new RobotCommandImpl().getCurrentState();
 	System.out.println(response.toString());
 	
-	RobotStateRes responseAfterInformReachedLocker = new RobotCommandImpl().informReachedLocker();
+	RobotStateRes responseAfterInformReachedLocker = 
+               new RobotCommandImpl().informReachedLocker();
 	System.out.println(responseAfterInformReachedLocker.toString());
 	
 
-	RobotStateRes responseAfterInformLockerOpened = new RobotCommandImpl().informLockerOpened();
+	RobotStateRes responseAfterInformLockerOpened =
+                  new RobotCommandImpl().informLockerOpened();
 	System.out.println(responseAfterInformLockerOpened.toString());
 	
 
-	RobotStateRes responseAfterInformReachedDesk = new RobotCommandImpl().informReachedDesk();
+	RobotStateRes responseAfterInformReachedDesk = 
+                     new RobotCommandImpl().informReachedDesk();
 	System.out.println(responseAfterInformReachedDesk.toString());
 	
 
-	RobotStateRes responseAfterInformPackageDelivered = new RobotCommandImpl().informPackageDelivered();
+	RobotStateRes responseAfterInformPackageDelivered = 
+                          new RobotCommandImpl().informPackageDelivered();
 	System.out.println(responseAfterInformPackageDelivered.toString());
 	
 
-	RobotStateRes responseAfterResetState = new RobotCommandImpl().resetState();
+	RobotStateRes responseAfterResetState = 
+                                     new RobotCommandImpl().resetState();
 	System.out.println(responseAfterResetState.toString());
 	
 
