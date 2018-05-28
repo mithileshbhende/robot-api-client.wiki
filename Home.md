@@ -1,4 +1,4 @@
-``import com.jpm.robotics.client.RobotCommandImpl; 
+`import com.jpm.robotics.client.RobotCommandImpl; 
 import com.jpm.robotics.client.RobotStateRes;
 
 public class ClientClass {
@@ -31,7 +31,10 @@ public static void main(String ag[]){
 
 }
 }
-``
+`
+
+# APIs 
+
 * To Start:
 https://robot-server-v1.herokuapp.com/commands?updateState=start&user=XXXX2 
 
@@ -53,7 +56,7 @@ https://robot-server-v1.herokuapp.com/reset
 * Following gets the current state of the flags.
 https://robot-server-v1.herokuapp.com/commands
 
-Class RobotStateRes{
+# Class RobotStateRes flags are as follows: 
 
 * private String atBase; // Values Y/N; default Value Y
 * private String proceedToLocker; // Values Y/N; default Value Y
