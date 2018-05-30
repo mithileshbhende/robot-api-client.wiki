@@ -26,7 +26,11 @@ public static void main(String ag[]){
 	RobotStateRes responseAfterInformPackageDelivered = 
                           new RobotCommandImpl().informPackageDelivered();
 	System.out.println(responseAfterInformPackageDelivered.toString());
-	
+
+	RobotStateRes responseAfterReachedBase = 
+                          new RobotCommandImpl().informReachedBase();
+	System.out.println(responseAfterReachedBase.toString());
+
 
 	RobotStateRes responseAfterResetState = 
                                      new RobotCommandImpl().resetState();
@@ -40,25 +44,28 @@ public static void main(String ag[]){
 # APIs 
 
 * To Start:
-https://robot-server-v1.herokuapp.com/commands?updateState=start&user=XXXX2 
+http://robot-server-v1.herokuapp.com/commands?updateState=start&user=XXXX2 
 
 * Reached Locker: 
-https://robot-server-v1.herokuapp.com/commands?updateState=reachedLocker 
+http://robot-server-v1.herokuapp.com/commands?updateState=reachedLocker 
 
 * Locker Opened:
-https://robot-server-v1.herokuapp.com/commands?updateState=lockerOpened 
+http://robot-server-v1.herokuapp.com/commands?updateState=lockerOpened 
 
 * Reached Desk:
-https://robot-server-v1.herokuapp.com/commands?updateState=reachedDesk 
+http://robot-server-v1.herokuapp.com/commands?updateState=reachedDesk 
 
 * Package Delivered To Desk:
-https://robot-server-v1.herokuapp.com/commands?updateState=packageDelivered 
+http://robot-server-v1.herokuapp.com/commands?updateState=packageDelivered 
+
+* Robot Reached Base :
+http://robot-server-v1.herokuapp.com/commands?updateState=reachedBase
 
 * Following resets the states of all the flags
-https://robot-server-v1.herokuapp.com/reset 
+http://robot-server-v1.herokuapp.com/reset 
 
 * Following gets the current state of the flags.
-https://robot-server-v1.herokuapp.com/commands
+http://robot-server-v1.herokuapp.com/commands
 
 # Class RobotStateRes flags are as follows: 
 
